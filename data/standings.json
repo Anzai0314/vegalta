@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T07:51:22.371603+09:00",
+  "updatedAt": "2026-11-28T22:45:36.455181+09:00",
   "season": "2026/27",
   "competition": "明治安田Ｊ２リーグ",
   "source": "https://data.j-league.or.jp/SFRT01/?search=search&yearId=2026&yearIdLabel=2026/27&competitionId=727&competitionIdLabel=明治安田Ｊ２リーグ&competitionSectionId=0&competitionSectionIdLabel=最新節&homeAwayFlg=3",
@@ -19,6 +19,19 @@
     },
     {
       "rank": 2,
+      "team": "ＲＢ大宮アルディージャ",
+      "points": 36,
+      "played": 20,
+      "win": 10,
+      "draw": 6,
+      "lose": 4,
+      "goalsFor": 36,
+      "goalsAgainst": 25,
+      "goalDiff": 11,
+      "highlight": false
+    },
+    {
+      "rank": 3,
       "team": "カターレ富山",
       "points": 35,
       "played": 19,
@@ -31,7 +44,7 @@
       "highlight": false
     },
     {
-      "rank": 3,
+      "rank": 4,
       "team": "ベガルタ仙台",
       "points": 34,
       "played": 19,
@@ -44,7 +57,7 @@
       "highlight": true
     },
     {
-      "rank": 4,
+      "rank": 5,
       "team": "横浜ＦＣ",
       "points": 34,
       "played": 19,
@@ -54,19 +67,6 @@
       "goalsFor": 34,
       "goalsAgainst": 22,
       "goalDiff": 12,
-      "highlight": false
-    },
-    {
-      "rank": 5,
-      "team": "ＲＢ大宮アルディージャ",
-      "points": 33,
-      "played": 19,
-      "win": 9,
-      "draw": 6,
-      "lose": 4,
-      "goalsFor": 33,
-      "goalsAgainst": 23,
-      "goalDiff": 10,
       "highlight": false
     },
     {
@@ -229,13 +229,13 @@
       "rank": 18,
       "team": "ＦＣ今治",
       "points": 18,
-      "played": 19,
+      "played": 20,
       "win": 5,
       "draw": 3,
-      "lose": 11,
-      "goalsFor": 19,
-      "goalsAgainst": 35,
-      "goalDiff": -16,
+      "lose": 12,
+      "goalsFor": 21,
+      "goalsAgainst": 38,
+      "goalDiff": -17,
       "highlight": false
     },
     {
