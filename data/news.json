@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T05:57:52.109542+09:00",
+  "updatedAt": "2026-12-06T10:59:52.152138+09:00",
   "query": "ベガルタ仙台",
   "items": [
     {
@@ -7,6 +7,12 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MZDRJRHZCVEozSWRlTWxrRzJnNUc3eGRxNUg5LWtRYzFhRy1SckN3c3VtLWNmcnk4eEhhSjhGUWxPU09udS0wNXB5Ui1hLUVZUXNYU1JLbjZrRms?oc=5",
       "source": "河北新報オンライン",
       "publishedAt": "2026-12-04T06:30:00+00:00"
+    },
+    {
+      "title": "J2｜順位・日程・結果・個人成績【2026/27】",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SWjBpTk8zNUpLWUN2elRBZk44bEF3WWhCZGt0amFVTWttWmtaZ0pYRFVUZFk3bDExcFZVUzBzVWlCeDZZdmlkZC1oZTdXUlZPRm50QVlBaG1DUTRRaERsbXhTa2g?oc=5",
+      "source": "フットボールチャンネル",
+      "publishedAt": "2026-12-05T11:44:51+00:00"
     },
     {
       "title": "最高額は誰だ！ J2最新市場価値ランキング8位。今度は味方？ 昨季最終節で仙台の昇格を阻んだ男（フットボールチャンネル）",
@@ -21,34 +27,16 @@
       "publishedAt": "2026-12-05T05:50:34+00:00"
     },
     {
-      "title": "12/12・仙台戦 グッズ情報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XSzAzWGF6Z2FaX0YyWFg0S2F5WE5mNWpjcUt5LTl2ajhUN2JWTVppZmVTMGx2WkM4ZE1udlVHbVNFMTAtZGJtdWxNVGFseHZPRkxKT09iSS1Edw?oc=5",
-      "source": "大宮アルディージャ",
-      "publishedAt": "2026-12-04T06:30:00+00:00"
-    },
-    {
-      "title": "12/12・仙台戦 スタジアムグルメ情報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96Z1R2NU9ZaThydmZKOVVaRXVRYjUzVkJCTXlkUEZvTVE3aWFtVUdWdmh0VjNjWk92R3I5allyd003T0J6TmlDOUszOHM3ZEdOZzFMYnNLRVhwUQ?oc=5",
-      "source": "大宮アルディージャ",
-      "publishedAt": "2026-12-04T06:30:00+00:00"
-    },
-    {
       "title": "[プレミアリーグEAST]昌平が自力で残留を決める…仙台ユースとの直接対決を制し、7試合ぶり白星:第21節",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXakM1cGZqbldvZXVxUHUyUjBieWdob3g3OXJUYlpra0xSWVJHcGR0X2M3VGFSQU5zdHNwa1dlRThMT2l1S0pWbmE4alIwOFFjOFc2Mjk2Vl9ORTdtZkM1bU82UmJyeEZTRnRR?oc=5",
       "source": "ゲキサカ",
       "publishedAt": "2026-12-05T05:58:00+00:00"
     },
     {
-      "title": "J2｜順位・日程・結果・個人成績【2026/27】",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SWjBpTk8zNUpLWUN2elRBZk44bEF3WWhCZGt0amFVTWttWmtaZ0pYRFVUZFk3bDExcFZVUzBzVWlCeDZZdmlkZC1oZTdXUlZPRm50QVlBaG1DUTRRaERsbXhTa2g?oc=5",
-      "source": "フットボールチャンネル",
-      "publishedAt": "2026-12-05T11:44:51+00:00"
-    },
-    {
-      "title": "【週末J2】年内残り2節 2位富山は4位大宮との“上位対決” 首位新潟は9位札幌 3位仙台は8位湘南＜第21節",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iOWdiNUtrTGFBOWh3QkIzbUJ5bHVQOG4zM0t6Mk5rRXo5MmtrV08xbmFHNjBQSV9lMDBBX3hzc0dlQWk2UTZYd0dabzBYZlBxTzJhaUZPOHhzSkttcWpXeVFOUmktcjZBRUNkU1J3?oc=5",
-      "source": "au Webポータル",
-      "publishedAt": "2026-12-04T22:12:29+00:00"
+      "title": "12/12・仙台戦 スタジアムグルメ情報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96Z1R2NU9ZaThydmZKOVVaRXVRYjUzVkJCTXlkUEZvTVE3aWFtVUdWdmh0VjNjWk92R3I5allyd003T0J6TmlDOUszOHM3ZEdOZzFMYnNLRVhwUQ?oc=5",
+      "source": "大宮アルディージャ",
+      "publishedAt": "2026-12-04T06:30:00+00:00"
     },
     {
       "title": "「緊張感と歴史のある試合。その中で決めるゴールは格別」みちのくダービーの幸せを噛みしめたベガルタ仙台・岩渕弘人＜村林いづみ マイクと紡ぐ物語",
@@ -75,16 +63,22 @@
       "publishedAt": "2026-12-05T07:00:00+00:00"
     },
     {
+      "title": "＜12/6更新＞【12月6日 J2 湘南戦】七北田公園内のブース出店について",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51VHlWR3ROXzY2WEVYVlZ6Uk15ZTIxX0EzbDBseGdSaV9SZVBQazJlbkI3OTFaYkpDWEh3ZnNoSmt2TWJfWVd2NzhTZ0dsR0tpSGtyVHdqZm5HUG9Uc2xQa0Mxak5DY19J?oc=5",
+      "source": "ベガルタ仙台オフィシャルサイト",
+      "publishedAt": "2026-12-06T01:33:52+00:00"
+    },
+    {
       "title": "＜情報更新＞【12月6日 J2 湘南戦】環境・最強・スタジアム 中丸雄一トークショーのお知らせ",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fdU9UR0RabGtlUk5keWRKU19mbEhvNVNJeGVYMkx3MC16U1lJaTJZSUIyYWdBUUdSSmxXUmdBSGo4SlBVNmhTV3JES0FCa1pqbU9fQkVnRGdqc1BCZ3hxUkhpN1lxSFZV?oc=5",
       "source": "ベガルタ仙台オフィシャルサイト",
       "publishedAt": "2026-12-04T02:40:46+00:00"
     },
     {
-      "title": "【12月6日 J2 湘南戦】ベガルタ仙台公式LINE限定抽選会「ベガくじ！」第11回 開催のお知らせ",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hckRkeTFNNU5DbVdDWFZFNVhUb3FMNjdNbVhXeFFNTFZqNldKVUhPVXhLanEtbW5RZ2RLTXJRQ3FCZGo1amlsdlZzZnQ0WmpiWFFJNUNDcmN5dU0xb1JjZ01OLTdYVUV1?oc=5",
-      "source": "ベガルタ仙台オフィシャルサイト",
-      "publishedAt": "2026-12-05T01:32:43+00:00"
+      "title": "11.30(月)トレーニングマッチ vs.ベガルタ仙台 試合結果のお知らせ",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2ODNjMy15N0EweWRTNFFjcFJfZzdheVdTRXo0cDRBREkzXzN1aHZpbG9XMEx0bjBBZUU2ZXZvWXZlX2lfOUw4TzhfclMxeHZRU0lVYXRKVlU?oc=5",
+      "source": "モンテディオ山形 オフィシャルサイト",
+      "publishedAt": "2026-11-30T07:05:38+00:00"
     },
     {
       "title": "【12月6日 J2 湘南戦】いもくり佐太郎マッチデー AKB48 佐藤綺星さん、川村結衣さん、大賀彩姫さん来場のお知らせ",
@@ -93,10 +87,16 @@
       "publishedAt": "2026-12-03T08:00:00+00:00"
     },
     {
-      "title": "練習試合 モンテディオ山形戦の結果について",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2bU95ZUNpenBwRE5oWklaMWtXODBpb2RJdnBOZlc0eWdMYVl3TVh1eVdGV21oWkpETmdWbmpabmNkVWE5cEJsOTBSak02X3F2TUk3WGltNGg0Ung3Ni02TnBiQ1poOG5N?oc=5",
+      "title": "【12月6日 J2 湘南戦】ベガフーズ通信Vol.11のお知らせ",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96eW5SbDl1bzR1Z2xBWWZqYjJhQUFnUDZlbXFDWkV3aDJON3A2a0VGbWhVYURmVUZCVHRRLTB2QkZLeHB4aHNRaUdoTlhVdGlTaFBPZ2FPWHl1dVdoTjdUU3VUTkdjUndJ?oc=5",
       "source": "ベガルタ仙台オフィシャルサイト",
-      "publishedAt": "2026-11-30T07:05:58+00:00"
+      "publishedAt": "2026-12-03T03:10:31+00:00"
+    },
+    {
+      "title": "【12月6日 J2 湘南戦】ベガルタ仙台公式LINE限定抽選会「ベガくじ！」第11回 開催のお知らせ",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hckRkeTFNNU5DbVdDWFZFNVhUb3FMNjdNbVhXeFFNTFZqNldKVUhPVXhLanEtbW5RZ2RLTXJRQ3FCZGo1amlsdlZzZnQ0WmpiWFFJNUNDcmN5dU0xb1JjZ01OLTdYVUV1?oc=5",
+      "source": "ベガルタ仙台オフィシャルサイト",
+      "publishedAt": "2026-12-05T01:32:43+00:00"
     },
     {
       "title": "【12月6日 J2 湘南戦】新商品情報のお知らせ",
@@ -105,34 +105,10 @@
       "publishedAt": "2026-12-04T07:05:05+00:00"
     },
     {
-      "title": "「菅田真啓選手Jリーグ通算200試合出場記念グッズ」「KASHIYAMAスーツ 2026/27ビジュアルグッズ」お渡し日のお知らせ",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wMFpNUG1qdWFqT25KWlpMZ2VIazVjODJJdUdwczFzNFVQWm95c29oWlo1bnROZENmQ3VXRUZFQnRsbC1XY1d0bmd0RWs3WXhlRUpzT3A2emdYUGlMT0lWcFF0RVR6bnNBS2c?oc=5",
-      "source": "ベガルタ仙台オフィシャルサイト",
-      "publishedAt": "2026-12-04T09:05:28+00:00"
-    },
-    {
       "title": "【12月6日 J2 湘南戦】エキサイティングシートの入場場所、ご観戦について",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxeEw2SkcxZy1KUklZandmaWtDck1Oa2RPYThvNkdvc2hDM3pSWjJTTUJQdVBLdjNRcEtOZVVQYjBwUWh2OE0zV1dGVVU5ME1JWDNTNWZKN0lCWEhQVHMteFpaMjM0RzNB?oc=5",
       "source": "ベガルタ仙台オフィシャルサイト",
       "publishedAt": "2026-12-03T07:06:49+00:00"
-    },
-    {
-      "title": "【12月6日 J2 湘南戦】七北田公園内のブース出店について",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51VHlWR3ROXzY2WEVYVlZ6Uk15ZTIxX0EzbDBseGdSaV9SZVBQazJlbkI3OTFaYkpDWEh3ZnNoSmt2TWJfWVd2NzhTZ0dsR0tpSGtyVHdqZm5HUG9Uc2xQa0Mxak5DY19J?oc=5",
-      "source": "ベガルタ仙台オフィシャルサイト",
-      "publishedAt": "2026-12-03T03:37:39+00:00"
-    },
-    {
-      "title": "【12月6日 J2 湘南戦】ベガフーズ通信Vol.11のお知らせ",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96eW5SbDl1bzR1Z2xBWWZqYjJhQUFnUDZlbXFDWkV3aDJON3A2a0VGbWhVYURmVUZCVHRRLTB2QkZLeHB4aHNRaUdoTlhVdGlTaFBPZ2FPWHl1dVdoTjdUU3VUTkdjUndJ?oc=5",
-      "source": "ベガルタ仙台オフィシャルサイト",
-      "publishedAt": "2026-12-03T03:10:31+00:00"
-    },
-    {
-      "title": "【12月6日 J2 湘南戦】「ベガルタレジャーバッグ」来場者全員プレゼントのお知らせ",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHQTl5QjdYUDdObnFlNG1tbFpIMXdLdU5qOXFWUkNxUk5BWnNGcXExY2ZkRnNsLUVBRnRWUHpwRVNIRzhGX205SEViNXk4WmVBazFlSlpIVmtqZkNtYjlRX2wyc29EcW9G?oc=5",
-      "source": "ベガルタ仙台オフィシャルサイト",
-      "publishedAt": "2026-11-29T08:00:00+00:00"
     },
     {
       "title": "【11月29日 J2 山形戦】セブンプリント「ベガルタ仙台マッチデーブロマイド」販売開始のお知らせ",
@@ -141,16 +117,40 @@
       "publishedAt": "2026-12-01T05:09:13+00:00"
     },
     {
-      "title": "【12月6日 J2 湘南戦】スマホで事前注文・決済！「モバイル(事前)オーダー」サービスのお知らせ",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwQVFxUGF4T0M5bm1aUUNsTE1nQy11NmRqRk5ab3M5WkRXSHJrUG1teUhkc05QTzZWX3FlUHlwRXM0OENNVkd1NEFRbUkxdkRWdF9Kck5QOWstQ1haREc2dmljYTJMNWd1?oc=5",
-      "source": "ベガルタ仙台オフィシャルサイト",
-      "publishedAt": "2026-12-02T04:57:56+00:00"
-    },
-    {
       "title": "【12月6日 J2 湘南戦】環境省×Jリーグ「服のらくデコ活 クラブ対抗衣類回収バトル」第二回目実施のお知らせ",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ndDN2bC1tTFYtX0R5endHLTdVRzJNa19ac2lNelBHNXMyQUFrblV4MjBpMlJRd3A4SkNRNmt4LVNiWlhuNElVZmYtbU84dV9aRmxlREc1d3NiczU2bU55NTNnZUZOaUVj?oc=5",
       "source": "ベガルタ仙台オフィシャルサイト",
       "publishedAt": "2026-12-02T03:07:45+00:00"
+    },
+    {
+      "title": "【12月6日 J2 湘南戦】「ベガルタレジャーバッグ」来場者全員プレゼントのお知らせ",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHQTl5QjdYUDdObnFlNG1tbFpIMXdLdU5qOXFWUkNxUk5BWnNGcXExY2ZkRnNsLUVBRnRWUHpwRVNIRzhGX205SEViNXk4WmVBazFlSlpIVmtqZkNtYjlRX2wyc29EcW9G?oc=5",
+      "source": "ベガルタ仙台オフィシャルサイト",
+      "publishedAt": "2026-11-29T08:00:00+00:00"
+    },
+    {
+      "title": "【11月29日 J2 山形戦】ベガルタ仙台オークション「HEROES」開始のお知らせ",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hVGJTWGluWUhyRXNobG5wNmZHS0lyQktlaUhTWTczdzdNWENZbW5ka2IxVEVqRVh4bkptb2lmNHR2eG84bnJzcGdCQWdYZUc1NTJSUjJMaE1mZ3VUc2JlazhpQ25FSHdO?oc=5",
+      "source": "ベガルタ仙台オフィシャルサイト",
+      "publishedAt": "2026-11-30T03:05:40+00:00"
+    },
+    {
+      "title": "シュナイダー潤之介氏の訃報に接しまして",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02T0NNZ3BYeGJJenVDMzJNbzk1TlZkOHFmdzR6Q2k2WS1ZSlptNnJWaDd2ZVZfVklINHR2SHdQVVlFZ00wSVhVSUJTRmYzdmNGYWtHOGFfZVl4cWpSdzZ3T0NxVktPYXB4?oc=5",
+      "source": "ベガルタ仙台オフィシャルサイト",
+      "publishedAt": "2026-11-22T08:00:00+00:00"
+    },
+    {
+      "title": "【11月15日 J2 秋田戦】ベガルタ仙台公式LINE限定抽選会「ベガくじ！」第9回 開催のお知らせ",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NY1NtLU9tbmFIWDd4LW1zSjhSVlJYWmtHWkF2b3lnT2lrWld6OW1sRWhTWnlTckpPWmxCekE0MENEYW9paE9weUl2TUI0cDN4M3o0Z18tUDZPclotdGlwVlJGNlFNN1E4?oc=5",
+      "source": "ベガルタ仙台オフィシャルサイト",
+      "publishedAt": "2026-11-14T08:00:00+00:00"
+    },
+    {
+      "title": "練習試合 順天堂大学戦の結果について",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CNzN1Y1Z6V1FjYUVPMXpDRTVEU19Pc1RUdGlEV1pZMElBT3RQVEZUVzBLUXVQQ1h4akNPdFNTWk1leDFpclhScjhZckN2QkVhbDBhSVpjSHYyTTlWaTBySlFUZmh5OGtP?oc=5",
+      "source": "ベガルタ仙台オフィシャルサイト",
+      "publishedAt": "2026-11-16T08:00:00+00:00"
     }
   ]
 }
