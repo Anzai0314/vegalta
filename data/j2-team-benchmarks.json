@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:02:53.168989+09:00",
+  "updatedAt": "2026-12-09T14:28:27.611892+09:00",
   "season": "2026/27",
   "competition": "J2",
   "sourceUpdatedAt": "Football LAB掲載時点",
@@ -12,27 +12,27 @@
       "label": "攻撃回数",
       "unit": "回",
       "better": "high",
-      "sendai": 124.1,
-      "leagueAverage": 122.055,
-      "difference": 2.045,
-      "rank": 6,
+      "sendai": 124.8,
+      "leagueAverage": 122.075,
+      "difference": 2.725,
+      "rank": 5,
       "teamCount": 20,
       "teams": [
         {
           "teamId": "aki",
-          "value": 126.9
+          "value": 127.8
         },
         {
           "teamId": "fuji",
-          "value": 121.1
+          "value": 122.1
         },
         {
           "teamId": "hach",
-          "value": 133.4
+          "value": 132.4
         },
         {
           "teamId": "ifc",
-          "value": 134.1
+          "value": 133.0
         },
         {
           "teamId": "imab",
@@ -40,19 +40,19 @@
         },
         {
           "teamId": "iwat",
-          "value": 120.8
+          "value": 121.1
         },
         {
           "teamId": "kofu",
-          "value": 122.7
+          "value": 122.5
         },
         {
           "teamId": "myzk",
-          "value": 119.2
+          "value": 119.3
         },
         {
           "teamId": "niig",
-          "value": 123.1
+          "value": 122.5
         },
         {
           "teamId": "oita",
@@ -60,19 +60,19 @@
         },
         {
           "teamId": "omiy",
-          "value": 121.7
+          "value": 121.2
         },
         {
           "teamId": "sapp",
-          "value": 118.3
+          "value": 117.9
         },
         {
           "teamId": "send",
-          "value": 124.1
+          "value": 124.8
         },
         {
           "teamId": "shon",
-          "value": 123.6
+          "value": 123.5
         },
         {
           "teamId": "to-c",
@@ -80,23 +80,23 @@
         },
         {
           "teamId": "toku",
-          "value": 112.2
+          "value": 112.3
         },
         {
           "teamId": "tosu",
-          "value": 115.8
+          "value": 116.1
         },
         {
           "teamId": "toya",
-          "value": 124.3
+          "value": 124.1
         },
         {
           "teamId": "y-fc",
-          "value": 115.9
+          "value": 116.2
         },
         {
           "teamId": "yama",
-          "value": 116.6
+          "value": 117.4
         }
       ]
     },
@@ -104,27 +104,27 @@
       "label": "シュート",
       "unit": "本",
       "better": "high",
-      "sendai": 17.8,
-      "leagueAverage": 14.005,
-      "difference": 3.795,
+      "sendai": 18.2,
+      "leagueAverage": 14.06,
+      "difference": 4.14,
       "rank": 2,
       "teamCount": 20,
       "teams": [
         {
           "teamId": "aki",
-          "value": 12.6
+          "value": 12.4
         },
         {
           "teamId": "fuji",
-          "value": 11.5
+          "value": 11.4
         },
         {
           "teamId": "hach",
-          "value": 13.8
+          "value": 13.6
         },
         {
           "teamId": "ifc",
-          "value": 15.3
+          "value": 14.8
         },
         {
           "teamId": "imab",
@@ -132,19 +132,19 @@
         },
         {
           "teamId": "iwat",
-          "value": 13.9
+          "value": 14.4
         },
         {
           "teamId": "kofu",
-          "value": 10.8
+          "value": 10.6
         },
         {
           "teamId": "myzk",
-          "value": 14.7
+          "value": 14.6
         },
         {
           "teamId": "niig",
-          "value": 12.8
+          "value": 12.6
         },
         {
           "teamId": "oita",
@@ -156,11 +156,11 @@
         },
         {
           "teamId": "sapp",
-          "value": 12.1
+          "value": 12.2
         },
         {
           "teamId": "send",
-          "value": 17.8
+          "value": 18.2
         },
         {
           "teamId": "shon",
@@ -168,27 +168,27 @@
         },
         {
           "teamId": "to-c",
-          "value": 14.3
+          "value": 14.4
         },
         {
           "teamId": "toku",
-          "value": 11.4
+          "value": 11.3
         },
         {
           "teamId": "tosu",
-          "value": 17.0
+          "value": 17.1
         },
         {
           "teamId": "toya",
-          "value": 19.0
+          "value": 19.1
         },
         {
           "teamId": "y-fc",
-          "value": 16.0
+          "value": 16.3
         },
         {
           "teamId": "yama",
-          "value": 13.4
+          "value": 14.5
         }
       ]
     },
@@ -196,19 +196,19 @@
       "label": "チャンス構築率",
       "unit": "%",
       "better": "high",
-      "sendai": 14.3,
-      "leagueAverage": 11.47,
-      "difference": 2.83,
+      "sendai": 14.6,
+      "leagueAverage": 11.535,
+      "difference": 3.065,
       "rank": 3,
       "teamCount": 20,
       "teams": [
         {
           "teamId": "aki",
-          "value": 9.9
+          "value": 9.7
         },
         {
           "teamId": "fuji",
-          "value": 9.5
+          "value": 9.3
         },
         {
           "teamId": "hach",
@@ -216,7 +216,7 @@
         },
         {
           "teamId": "ifc",
-          "value": 11.4
+          "value": 11.1
         },
         {
           "teamId": "imab",
@@ -224,19 +224,19 @@
         },
         {
           "teamId": "iwat",
-          "value": 11.5
+          "value": 11.9
         },
         {
           "teamId": "kofu",
-          "value": 8.8
+          "value": 8.6
         },
         {
           "teamId": "myzk",
-          "value": 12.3
+          "value": 12.2
         },
         {
           "teamId": "niig",
-          "value": 10.4
+          "value": 10.3
         },
         {
           "teamId": "oita",
@@ -244,15 +244,15 @@
         },
         {
           "teamId": "omiy",
-          "value": 12.2
+          "value": 12.3
         },
         {
           "teamId": "sapp",
-          "value": 10.2
+          "value": 10.3
         },
         {
           "teamId": "send",
-          "value": 14.3
+          "value": 14.6
         },
         {
           "teamId": "shon",
@@ -260,7 +260,7 @@
         },
         {
           "teamId": "to-c",
-          "value": 11.6
+          "value": 11.7
         },
         {
           "teamId": "toku",
@@ -268,19 +268,19 @@
         },
         {
           "teamId": "tosu",
-          "value": 14.7
+          "value": 14.8
         },
         {
           "teamId": "toya",
-          "value": 15.3
+          "value": 15.4
         },
         {
           "teamId": "y-fc",
-          "value": 13.8
+          "value": 14.1
         },
         {
           "teamId": "yama",
-          "value": 11.5
+          "value": 12.4
         }
       ]
     },
@@ -288,9 +288,9 @@
       "label": "得点",
       "unit": "点",
       "better": "high",
-      "sendai": 1.8,
-      "leagueAverage": 1.295,
-      "difference": 0.505,
+      "sendai": 1.9,
+      "leagueAverage": 1.31,
+      "difference": 0.59,
       "rank": 1,
       "teamCount": 20,
       "teams": [
@@ -308,7 +308,7 @@
         },
         {
           "teamId": "ifc",
-          "value": 1.6
+          "value": 1.7
         },
         {
           "teamId": "imab",
@@ -336,15 +336,15 @@
         },
         {
           "teamId": "omiy",
-          "value": 1.8
+          "value": 1.9
         },
         {
           "teamId": "sapp",
-          "value": 1.4
+          "value": 1.3
         },
         {
           "teamId": "send",
-          "value": 1.8
+          "value": 1.9
         },
         {
           "teamId": "shon",
@@ -352,7 +352,7 @@
         },
         {
           "teamId": "to-c",
-          "value": 1.4
+          "value": 1.3
         },
         {
           "teamId": "toku",
@@ -364,7 +364,7 @@
         },
         {
           "teamId": "toya",
-          "value": 1.6
+          "value": 1.7
         },
         {
           "teamId": "y-fc",
@@ -372,7 +372,7 @@
         },
         {
           "teamId": "yama",
-          "value": 0.9
+          "value": 1.0
         }
       ]
     },
@@ -380,27 +380,27 @@
       "label": "シュート成功率",
       "unit": "%",
       "better": "high",
-      "sendai": 10.1,
-      "leagueAverage": 9.095,
-      "difference": 1.005,
+      "sendai": 10.2,
+      "leagueAverage": 9.12,
+      "difference": 1.08,
       "rank": 7,
       "teamCount": 20,
       "teams": [
         {
           "teamId": "aki",
-          "value": 8.7
+          "value": 8.5
         },
         {
           "teamId": "fuji",
-          "value": 7.9
+          "value": 8.0
         },
         {
           "teamId": "hach",
-          "value": 5.8
+          "value": 5.6
         },
         {
           "teamId": "ifc",
-          "value": 10.5
+          "value": 11.3
         },
         {
           "teamId": "imab",
@@ -408,19 +408,19 @@
         },
         {
           "teamId": "iwat",
-          "value": 8.6
+          "value": 8.3
         },
         {
           "teamId": "kofu",
-          "value": 7.0
+          "value": 7.2
         },
         {
           "teamId": "myzk",
-          "value": 10.9
+          "value": 10.8
         },
         {
           "teamId": "niig",
-          "value": 12.6
+          "value": 12.5
         },
         {
           "teamId": "oita",
@@ -428,15 +428,15 @@
         },
         {
           "teamId": "omiy",
-          "value": 12.1
+          "value": 12.5
         },
         {
           "teamId": "sapp",
-          "value": 11.6
+          "value": 10.9
         },
         {
           "teamId": "send",
-          "value": 10.1
+          "value": 10.2
         },
         {
           "teamId": "shon",
@@ -444,7 +444,7 @@
         },
         {
           "teamId": "to-c",
-          "value": 9.5
+          "value": 8.9
         },
         {
           "teamId": "toku",
@@ -452,19 +452,19 @@
         },
         {
           "teamId": "tosu",
-          "value": 7.4
+          "value": 7.8
         },
         {
           "teamId": "toya",
-          "value": 8.4
+          "value": 8.8
         },
         {
           "teamId": "y-fc",
-          "value": 11.0
+          "value": 11.1
         },
         {
           "teamId": "yama",
-          "value": 6.4
+          "value": 6.6
         }
       ]
     },
@@ -473,22 +473,22 @@
       "unit": "回",
       "better": "low",
       "sendai": 121.5,
-      "leagueAverage": 122.04,
-      "difference": -0.54,
-      "rank": 10,
+      "leagueAverage": 122.065,
+      "difference": -0.565,
+      "rank": 9,
       "teamCount": 20,
       "teams": [
         {
           "teamId": "aki",
-          "value": 134.8
+          "value": 135.2
         },
         {
           "teamId": "fuji",
-          "value": 119.5
+          "value": 120.8
         },
         {
           "teamId": "hach",
-          "value": 135.9
+          "value": 135.3
         },
         {
           "teamId": "ifc",
@@ -500,19 +500,19 @@
         },
         {
           "teamId": "iwat",
-          "value": 121.4
+          "value": 121.1
         },
         {
           "teamId": "kofu",
-          "value": 124.9
+          "value": 124.8
         },
         {
           "teamId": "myzk",
-          "value": 121.4
+          "value": 121.5
         },
         {
           "teamId": "niig",
-          "value": 124.4
+          "value": 123.7
         },
         {
           "teamId": "oita",
@@ -520,11 +520,11 @@
         },
         {
           "teamId": "omiy",
-          "value": 123.3
+          "value": 123.1
         },
         {
           "teamId": "sapp",
-          "value": 115.9
+          "value": 115.7
         },
         {
           "teamId": "send",
@@ -532,7 +532,7 @@
         },
         {
           "teamId": "shon",
-          "value": 123.1
+          "value": 123.8
         },
         {
           "teamId": "to-c",
@@ -540,23 +540,23 @@
         },
         {
           "teamId": "toku",
-          "value": 114.3
+          "value": 114.8
         },
         {
           "teamId": "tosu",
-          "value": 113.6
+          "value": 113.9
         },
         {
           "teamId": "toya",
-          "value": 122.2
+          "value": 121.7
         },
         {
           "teamId": "y-fc",
-          "value": 111.9
+          "value": 112.0
         },
         {
           "teamId": "yama",
-          "value": 116.1
+          "value": 115.8
         }
       ]
     },
@@ -564,27 +564,27 @@
       "label": "被シュート",
       "unit": "本",
       "better": "low",
-      "sendai": 10.1,
-      "leagueAverage": 14.0,
-      "difference": -3.9,
+      "sendai": 10.2,
+      "leagueAverage": 14.065,
+      "difference": -3.865,
       "rank": 1,
       "teamCount": 20,
       "teams": [
         {
           "teamId": "aki",
-          "value": 15.5
-        },
-        {
-          "teamId": "fuji",
           "value": 15.2
         },
         {
+          "teamId": "fuji",
+          "value": 14.9
+        },
+        {
           "teamId": "hach",
-          "value": 12.5
+          "value": 13.1
         },
         {
           "teamId": "ifc",
-          "value": 12.2
+          "value": 13.4
         },
         {
           "teamId": "imab",
@@ -592,15 +592,15 @@
         },
         {
           "teamId": "iwat",
-          "value": 14.0
+          "value": 13.8
         },
         {
           "teamId": "kofu",
-          "value": 15.2
+          "value": 15.4
         },
         {
           "teamId": "myzk",
-          "value": 11.4
+          "value": 11.6
         },
         {
           "teamId": "niig",
@@ -612,31 +612,31 @@
         },
         {
           "teamId": "omiy",
-          "value": 12.8
+          "value": 13.2
         },
         {
           "teamId": "sapp",
-          "value": 13.3
+          "value": 13.1
         },
         {
           "teamId": "send",
-          "value": 10.1
+          "value": 10.2
         },
         {
           "teamId": "shon",
-          "value": 14.4
+          "value": 15.0
         },
         {
           "teamId": "to-c",
-          "value": 18.3
+          "value": 18.0
         },
         {
           "teamId": "toku",
-          "value": 14.4
+          "value": 14.8
         },
         {
           "teamId": "tosu",
-          "value": 10.5
+          "value": 10.3
         },
         {
           "teamId": "toya",
@@ -644,11 +644,11 @@
         },
         {
           "teamId": "y-fc",
-          "value": 15.0
+          "value": 14.7
         },
         {
           "teamId": "yama",
-          "value": 16.7
+          "value": 16.1
         }
       ]
     },
@@ -656,27 +656,27 @@
       "label": "被チャンス構築率",
       "unit": "%",
       "better": "low",
-      "sendai": 8.3,
-      "leagueAverage": 11.49,
-      "difference": -3.19,
+      "sendai": 8.4,
+      "leagueAverage": 11.545,
+      "difference": -3.145,
       "rank": 1,
       "teamCount": 20,
       "teams": [
         {
           "teamId": "aki",
-          "value": 11.5
+          "value": 11.3
         },
         {
           "teamId": "fuji",
-          "value": 12.7
+          "value": 12.3
         },
         {
           "teamId": "hach",
-          "value": 9.2
+          "value": 9.6
         },
         {
           "teamId": "ifc",
-          "value": 9.2
+          "value": 10.1
         },
         {
           "teamId": "imab",
@@ -684,19 +684,19 @@
         },
         {
           "teamId": "iwat",
-          "value": 11.5
+          "value": 11.4
         },
         {
           "teamId": "kofu",
-          "value": 12.1
+          "value": 12.3
         },
         {
           "teamId": "myzk",
-          "value": 9.4
+          "value": 9.6
         },
         {
           "teamId": "niig",
-          "value": 11.4
+          "value": 11.5
         },
         {
           "teamId": "oita",
@@ -704,43 +704,43 @@
         },
         {
           "teamId": "omiy",
-          "value": 10.4
+          "value": 10.7
         },
         {
           "teamId": "sapp",
-          "value": 11.4
-        },
-        {
-          "teamId": "send",
-          "value": 8.3
-        },
-        {
-          "teamId": "shon",
-          "value": 11.7
-        },
-        {
-          "teamId": "to-c",
-          "value": 15.1
-        },
-        {
-          "teamId": "toku",
-          "value": 12.6
-        },
-        {
-          "teamId": "tosu",
-          "value": 9.2
-        },
-        {
-          "teamId": "toya",
           "value": 11.3
         },
         {
+          "teamId": "send",
+          "value": 8.4
+        },
+        {
+          "teamId": "shon",
+          "value": 12.1
+        },
+        {
+          "teamId": "to-c",
+          "value": 14.8
+        },
+        {
+          "teamId": "toku",
+          "value": 12.9
+        },
+        {
+          "teamId": "tosu",
+          "value": 9.1
+        },
+        {
+          "teamId": "toya",
+          "value": 11.4
+        },
+        {
           "teamId": "y-fc",
-          "value": 13.4
+          "value": 13.1
         },
         {
           "teamId": "yama",
-          "value": 14.3
+          "value": 13.9
         }
       ]
     },
@@ -749,18 +749,18 @@
       "unit": "点",
       "better": "low",
       "sendai": 0.9,
-      "leagueAverage": 1.31,
-      "difference": -0.41,
+      "leagueAverage": 1.29,
+      "difference": -0.39,
       "rank": 1,
       "teamCount": 20,
       "teams": [
         {
           "teamId": "aki",
-          "value": 1.2
+          "value": 1.1
         },
         {
           "teamId": "fuji",
-          "value": 1.3
+          "value": 1.2
         },
         {
           "teamId": "hach",
@@ -768,7 +768,7 @@
         },
         {
           "teamId": "ifc",
-          "value": 1.3
+          "value": 1.4
         },
         {
           "teamId": "imab",
@@ -784,11 +784,11 @@
         },
         {
           "teamId": "myzk",
-          "value": 1.2
+          "value": 1.1
         },
         {
           "teamId": "niig",
-          "value": 1.5
+          "value": 1.4
         },
         {
           "teamId": "oita",
@@ -800,7 +800,7 @@
         },
         {
           "teamId": "sapp",
-          "value": 1.3
+          "value": 1.2
         },
         {
           "teamId": "send",
@@ -808,15 +808,15 @@
         },
         {
           "teamId": "shon",
-          "value": 0.9
+          "value": 1.0
         },
         {
           "teamId": "to-c",
-          "value": 1.8
+          "value": 1.7
         },
         {
           "teamId": "toku",
-          "value": 1.2
+          "value": 1.1
         },
         {
           "teamId": "tosu",
@@ -824,15 +824,15 @@
         },
         {
           "teamId": "toya",
-          "value": 0.9
+          "value": 1.0
         },
         {
           "teamId": "y-fc",
-          "value": 1.2
+          "value": 1.1
         },
         {
           "teamId": "yama",
-          "value": 1.2
+          "value": 1.3
         }
       ]
     },
@@ -840,27 +840,27 @@
       "label": "被シュート成功率",
       "unit": "%",
       "better": "low",
-      "sendai": 8.9,
-      "leagueAverage": 9.185,
-      "difference": -0.285,
+      "sendai": 8.8,
+      "leagueAverage": 9.19,
+      "difference": -0.39,
       "rank": 10,
       "teamCount": 20,
       "teams": [
         {
           "teamId": "aki",
-          "value": 7.4
+          "value": 7.5
         },
         {
           "teamId": "fuji",
-          "value": 8.2
+          "value": 8.0
         },
         {
           "teamId": "hach",
-          "value": 11.6
+          "value": 11.7
         },
         {
           "teamId": "ifc",
-          "value": 10.7
+          "value": 10.3
         },
         {
           "teamId": "imab",
@@ -868,7 +868,7 @@
         },
         {
           "teamId": "iwat",
-          "value": 6.4
+          "value": 6.6
         },
         {
           "teamId": "kofu",
@@ -876,11 +876,11 @@
         },
         {
           "teamId": "myzk",
-          "value": 10.1
+          "value": 9.4
         },
         {
           "teamId": "niig",
-          "value": 10.3
+          "value": 9.7
         },
         {
           "teamId": "oita",
@@ -888,43 +888,43 @@
         },
         {
           "teamId": "omiy",
-          "value": 9.8
+          "value": 10.1
         },
         {
           "teamId": "sapp",
-          "value": 9.4
+          "value": 9.5
         },
         {
           "teamId": "send",
-          "value": 8.9
+          "value": 8.8
         },
         {
           "teamId": "shon",
-          "value": 5.9
+          "value": 6.4
         },
         {
           "teamId": "to-c",
-          "value": 9.6
+          "value": 9.5
         },
         {
           "teamId": "toku",
-          "value": 8.0
-        },
-        {
-          "teamId": "tosu",
-          "value": 10.5
-        },
-        {
-          "teamId": "toya",
-          "value": 6.6
-        },
-        {
-          "teamId": "y-fc",
           "value": 7.7
         },
         {
-          "teamId": "yama",
+          "teamId": "tosu",
+          "value": 10.6
+        },
+        {
+          "teamId": "toya",
           "value": 7.2
+        },
+        {
+          "teamId": "y-fc",
+          "value": 7.4
+        },
+        {
+          "teamId": "yama",
+          "value": 8.0
         }
       ]
     },
@@ -932,27 +932,27 @@
       "label": "ゴール期待値",
       "unit": "",
       "better": "high",
-      "sendai": 1.802,
-      "leagueAverage": 1.352,
-      "difference": 0.45,
+      "sendai": 1.826,
+      "leagueAverage": 1.366,
+      "difference": 0.46,
       "rank": 1,
       "teamCount": 20,
       "teams": [
         {
           "teamId": "aki",
-          "value": 1.218
+          "value": 1.19
         },
         {
           "teamId": "fuji",
-          "value": 1.03
+          "value": 1.011
         },
         {
           "teamId": "hach",
-          "value": 1.264
+          "value": 1.232
         },
         {
           "teamId": "ifc",
-          "value": 1.465
+          "value": 1.409
         },
         {
           "teamId": "imab",
@@ -960,15 +960,15 @@
         },
         {
           "teamId": "iwat",
-          "value": 1.746
+          "value": 1.803
         },
         {
           "teamId": "kofu",
-          "value": 0.997
+          "value": 0.974
         },
         {
           "teamId": "myzk",
-          "value": 1.436
+          "value": 1.408
         },
         {
           "teamId": "niig",
@@ -980,43 +980,43 @@
         },
         {
           "teamId": "omiy",
-          "value": 1.518
+          "value": 1.567
         },
         {
           "teamId": "sapp",
-          "value": 1.021
+          "value": 1.033
         },
         {
           "teamId": "send",
-          "value": 1.802
+          "value": 1.826
         },
         {
           "teamId": "shon",
-          "value": 1.237
+          "value": 1.221
         },
         {
           "teamId": "to-c",
-          "value": 1.438
+          "value": 1.418
         },
         {
           "teamId": "toku",
-          "value": 0.985
+          "value": 0.979
         },
         {
           "teamId": "tosu",
-          "value": 1.672
+          "value": 1.749
         },
         {
           "teamId": "toya",
-          "value": 1.637
+          "value": 1.667
         },
         {
           "teamId": "y-fc",
-          "value": 1.626
+          "value": 1.693
         },
         {
           "teamId": "yama",
-          "value": 1.188
+          "value": 1.371
         }
       ]
     },
@@ -1024,27 +1024,27 @@
       "label": "被ゴール期待値",
       "unit": "",
       "better": "low",
-      "sendai": 0.95,
-      "leagueAverage": 1.352,
-      "difference": -0.402,
+      "sendai": 0.947,
+      "leagueAverage": 1.367,
+      "difference": -0.42,
       "rank": 1,
       "teamCount": 20,
       "teams": [
         {
           "teamId": "aki",
-          "value": 1.466
+          "value": 1.427
         },
         {
           "teamId": "fuji",
-          "value": 1.541
+          "value": 1.497
         },
         {
           "teamId": "hach",
-          "value": 1.515
+          "value": 1.587
         },
         {
           "teamId": "ifc",
-          "value": 1.39
+          "value": 1.563
         },
         {
           "teamId": "imab",
@@ -1052,19 +1052,19 @@
         },
         {
           "teamId": "iwat",
-          "value": 1.096
+          "value": 1.085
         },
         {
           "teamId": "kofu",
-          "value": 1.615
+          "value": 1.694
         },
         {
           "teamId": "myzk",
-          "value": 1.183
+          "value": 1.176
         },
         {
           "teamId": "niig",
-          "value": 1.286
+          "value": 1.285
         },
         {
           "teamId": "oita",
@@ -1072,7 +1072,7 @@
         },
         {
           "teamId": "omiy",
-          "value": 1.316
+          "value": 1.361
         },
         {
           "teamId": "sapp",
@@ -1080,35 +1080,35 @@
         },
         {
           "teamId": "send",
-          "value": 0.95
+          "value": 0.947
         },
         {
           "teamId": "shon",
-          "value": 1.319
+          "value": 1.365
         },
         {
           "teamId": "to-c",
-          "value": 1.623
+          "value": 1.586
         },
         {
           "teamId": "toku",
-          "value": 1.346
+          "value": 1.421
         },
         {
           "teamId": "tosu",
-          "value": 0.993
+          "value": 0.97
         },
         {
           "teamId": "toya",
-          "value": 1.257
+          "value": 1.318
         },
         {
           "teamId": "y-fc",
-          "value": 1.437
+          "value": 1.396
         },
         {
           "teamId": "yama",
-          "value": 1.406
+          "value": 1.353
         }
       ]
     }
