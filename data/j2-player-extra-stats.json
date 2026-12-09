@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:05:07.773386+09:00",
+  "updatedAt": "2026-12-09T14:39:44.455880+09:00",
   "season": "2026-27",
   "team": "ベガルタ仙台",
   "source": "Jリーグ公式 J STATS",
@@ -14,17 +14,17 @@
     {
       "number": 2,
       "name": "五十嵐 聖己",
-      "aerialDuelsWon": 19,
-      "aerialDuelWinRate": 61.3,
-      "duelsWon": 14,
+      "aerialDuelsWon": 21,
+      "aerialDuelWinRate": 61.8,
+      "duelsWon": 16,
       "interceptions": 1,
-      "chancesCreated": 10
+      "chancesCreated": 11
     },
     {
       "number": 3,
       "name": "奥山 政幸",
-      "aerialDuelsWon": 17,
-      "aerialDuelWinRate": 73.9,
+      "aerialDuelsWon": 18,
+      "aerialDuelWinRate": 75,
       "duelsWon": 23,
       "interceptions": 0,
       "chancesCreated": 3
@@ -32,8 +32,8 @@
     {
       "number": 5,
       "name": "菅田 真啓",
-      "aerialDuelsWon": 59,
-      "aerialDuelWinRate": 74.7,
+      "aerialDuelsWon": 62,
+      "aerialDuelWinRate": 73.8,
       "duelsWon": 12,
       "interceptions": 0,
       "chancesCreated": 8
@@ -59,11 +59,11 @@
     {
       "number": 8,
       "name": "武田 英寿",
-      "aerialDuelsWon": 17,
-      "aerialDuelWinRate": 63,
-      "duelsWon": 38,
-      "interceptions": 3,
-      "chancesCreated": 56
+      "aerialDuelsWon": 18,
+      "aerialDuelWinRate": 62.1,
+      "duelsWon": 42,
+      "interceptions": 5,
+      "chancesCreated": 60
     },
     {
       "number": 9,
@@ -78,10 +78,10 @@
       "number": 10,
       "name": "鎌田 大夢",
       "aerialDuelsWon": 6,
-      "aerialDuelWinRate": 60,
-      "duelsWon": 24,
-      "interceptions": 2,
-      "chancesCreated": 8
+      "aerialDuelWinRate": 54.5,
+      "duelsWon": 26,
+      "interceptions": 3,
+      "chancesCreated": 10
     },
     {
       "number": 11,
@@ -95,11 +95,11 @@
     {
       "number": 14,
       "name": "相良 竜之介",
-      "aerialDuelsWon": 8,
-      "aerialDuelWinRate": 61.5,
-      "duelsWon": 21,
+      "aerialDuelsWon": 10,
+      "aerialDuelWinRate": 66.7,
+      "duelsWon": 22,
       "interceptions": 0,
-      "chancesCreated": 5
+      "chancesCreated": 7
     },
     {
       "number": 15,
@@ -140,8 +140,8 @@
     {
       "number": 20,
       "name": "中田 有祐",
-      "aerialDuelsWon": 18,
-      "aerialDuelWinRate": 60,
+      "aerialDuelsWon": 20,
+      "aerialDuelWinRate": 62.5,
       "duelsWon": 2,
       "interceptions": 0,
       "chancesCreated": 1
@@ -149,18 +149,18 @@
     {
       "number": 22,
       "name": "髙田 椋汰",
-      "aerialDuelsWon": 45,
-      "aerialDuelWinRate": 61.6,
-      "duelsWon": 29,
+      "aerialDuelsWon": 46,
+      "aerialDuelWinRate": 62.2,
+      "duelsWon": 30,
       "interceptions": 2,
-      "chancesCreated": 23
+      "chancesCreated": 25
     },
     {
       "number": 27,
       "name": "岩渕 弘人",
-      "aerialDuelsWon": 27,
-      "aerialDuelWinRate": 46.6,
-      "duelsWon": 22,
+      "aerialDuelsWon": 30,
+      "aerialDuelWinRate": 45.5,
+      "duelsWon": 23,
       "interceptions": 2,
       "chancesCreated": 31
     },
@@ -168,10 +168,10 @@
       "number": 37,
       "name": "杉山 耀建",
       "aerialDuelsWon": 4,
-      "aerialDuelWinRate": 40,
-      "duelsWon": 40,
+      "aerialDuelWinRate": 36.4,
+      "duelsWon": 42,
       "interceptions": 0,
-      "chancesCreated": 17
+      "chancesCreated": 19
     },
     {
       "number": 42,
@@ -195,19 +195,19 @@
       "number": 47,
       "name": "荒木 駿太",
       "aerialDuelsWon": 4,
-      "aerialDuelWinRate": 36.4,
-      "duelsWon": 8,
+      "aerialDuelWinRate": 33.3,
+      "duelsWon": 9,
       "interceptions": 1,
-      "chancesCreated": 9
+      "chancesCreated": 11
     },
     {
       "number": 80,
       "name": "浅倉 廉",
-      "aerialDuelsWon": 4,
-      "aerialDuelWinRate": 40,
-      "duelsWon": 6,
+      "aerialDuelsWon": 5,
+      "aerialDuelWinRate": 41.7,
+      "duelsWon": 8,
       "interceptions": 3,
-      "chancesCreated": 17
+      "chancesCreated": 21
     }
   ]
 }
